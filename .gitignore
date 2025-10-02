@@ -1,0 +1,36 @@
+# macOS system files
+.DS_Store
+/games.json
+
+# Unity-generated temp/meta/cache
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uilds/
+obj/
+.vscode/
+
+# Build cache (if Unity project is embedded)
+*.csproj
+*.sln
+*.user
+*.pidb
+*.unityproj
+
+# WebGL artifacts inside game builds
+**/Build/*.mem
+**/Build/*.symbols.json
+**/Build/*.js.map
+
+# Logs
+*.log
+
+# Netlify deploy previews
+.netlify/
+
+# Node or package manager (if ever added for CMS or automation)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Any hidden thumbnails
+**/thumbnail.*
